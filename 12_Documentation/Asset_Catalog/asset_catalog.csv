@@ -1,0 +1,31 @@
+ID,Asset,Type,Location,Polygons (LOD0/1/2),Texture,Materials,Animations,Intended use,Optimization,Status
+SW01,Splitblade,Sword (3D),03_Swords/Splitblade,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW02,Holy_Sword,Sword (3D),03_Swords/Holy_Sword,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW03,Runeblade,Sword (3D),03_Swords/Runeblade,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW04,Dragonfang,Sword (3D),03_Swords/Dragonfang,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW05,Sawblade,Sword (3D),03_Swords/Sawblade,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW06,Citadel_Sword,Sword (3D),03_Swords/Citadel_Sword,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW07,Fishblade,Sword (3D),03_Swords/Fishblade,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW08,World_Tree,Sword (3D),03_Swords/World_Tree,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+SW09,Funerary_Sword,Sword (3D),03_Swords/Funerary_Sword,6000/3000/1200,1024 BC+N+MRO+E,2,Sword_* clips,Hero forging item,High,Prompt provided
+ENV01,Main forge room shell,Environment,01_Environment/Main_Forge,15000,1024 tiling,3,-,Main scene,High,Prompt provided
+ENV02,Dragon hall,Environment,01_Environment/Dragon_Environment,20000,2048 atlas,4,fog/fire,Dragon scene,Medium,Prompt provided
+ENV03,Props set (30),Props,01_Environment/Props,300-2000 each,1024 atlas,1 shared,-,Clutter,High,Prompt provided
+FRG01,Anvil,Prop,02_Forge/Anvil,5000/2500,1024,3,-,Core gameplay,High,Prompt provided
+FRG02,Hammer,Prop,02_Forge/Hammer,3000/1500,1024,2,Hammer_* (8),Core gameplay,High,Prompt provided
+REL01,Relic machine,Machine,04_Relics/Relic_Machine,20000/10000,2048,4,Machine_* (6),Relic system,Medium,Prompt provided
+REL02,Relic models (10 categories),Models,04_Relics/Relic_Models,3000/1500/600,512-1024,1 each,Relic_*,Rewards,High,Prompt provided
+REL03,RelicData asset template,Script,13_Unity_Scripts/RelicData.cs,-,-,-,-,Editable metadata,-,DELIVERED
+DRG01,Dragon,Character,05_Dragon,30000/15000/6000,2048,3,Dragon_* (11),Dragon scenes,Medium,Prompt provided
+UI01,Icons (30),UI SVG,06_UI/Icons,-,SVG vector,-,-,All UI,High,DELIVERED (SVG)
+UI02,"Screens (main menu, HUD, relic, dragon, settings...)",UI,06_UI,-,atlas per screen,-,UI_* clips,All UI,High,Prompt provided
+VFX01,Particle recipes,VFX,08_VFX,<=300 particles total,flipbook 4x4,-,-,Forge/relic/dragon/frenzy,High,Spec provided (+ForgeVfxPool.cs)
+AUD01,SFX + music list,Audio,09_Audio,-,-,-,-,All,-,Prompt provided
+BRD01,Logo / icon / splash,Branding,10_Branding,-,-,-,-,Marketing,-,Prompt provided
+DOC01,Reference board,Doc,12_Documentation/Reference_Board,-,-,-,-,Research,-,DELIVERED
+DOC02,Art direction + palette,Doc,12_Documentation/Art_Direction,-,-,-,-,Style,-,DELIVERED
+DOC03,Unity import guide + export settings,Doc,12_Documentation,-,-,-,-,Pipeline,-,DELIVERED
+SCR01,Sword condition controller,Script,13_Unity_Scripts,-,-,-,-,State switching,-,DELIVERED
+SCR02,Frenzy meter,Script,13_Unity_Scripts,-,-,-,-,Frenzy logic,-,DELIVERED
+SCR03,VFX pool,Script,13_Unity_Scripts,-,-,-,-,Performance,-,DELIVERED
+SCR04,Import postprocessor,Script,13_Unity_Scripts/Editor,-,-,-,-,Android import,-,DELIVERED
